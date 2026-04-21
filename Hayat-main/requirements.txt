@@ -1,0 +1,10 @@
+numpy
+scikit-learn
+streamlit
+streamlit-option-menu
+google-genai
+python-dotenv
+bcrypt
+reportlab
+plotly
+pandas

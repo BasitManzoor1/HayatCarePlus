@@ -90,4 +90,4 @@
 
 ## 👨‍💻 Author
 
-**Huzaif**
+**Basit Manzoor**
